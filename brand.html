@@ -1,0 +1,345 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>eSIMo Design — Brand</title>
+<meta name="description" content="Logo, colors, typography, and downloads — the visual system for eSIMo." />
+<link rel="icon" href="favicon.ico" />
+<link rel="apple-touch-icon" href="assets/logo/apple-icon.png" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="bg-orbs" aria-hidden="true"></div>
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div data-nav></div>
+
+  <main>
+
+    <!-- HERO -->
+    <section class="hero-frame" data-reveal>
+      <div class="chapter-mark">
+        <span class="num">05</span>
+        <span class="label">Brand Identity</span>
+      </div>
+      <h1 class="h1">The visual&nbsp;system.</h1>
+      <p class="lede">One mark. One wordmark. One accent dot. One font family, five weights. Kept consistent everywhere the eSIMo name appears.</p>
+      <svg class="hero-frame-art" viewBox="0 0 500 500" fill="none" aria-hidden="true">
+        <defs>
+          <radialGradient id="orb-b" cx="50%" cy="50%" r="50%">
+            <stop offset="0%" stop-color="#78d1ff" stop-opacity=".95"/>
+            <stop offset="55%" stop-color="#1CA4FF" stop-opacity=".55"/>
+            <stop offset="100%" stop-color="#1CA4FF" stop-opacity="0"/>
+          </radialGradient>
+          <pattern id="dots-b" x="0" y="0" width="42" height="42" patternUnits="userSpaceOnUse">
+            <circle cx="21" cy="21" r="1.6" fill="#78d1ff" opacity=".35"/>
+          </pattern>
+        </defs>
+        <rect x="60" y="60" width="380" height="380" fill="url(#dots-b)"/>
+        <circle cx="250" cy="250" r="200" stroke="#78d1ff" stroke-width=".8" opacity=".15"/>
+        <circle cx="250" cy="250" r="150" stroke="#1CA4FF" stroke-width="1" opacity=".28"/>
+        <circle cx="250" cy="250" r="100" stroke="#1CA4FF" stroke-width="1.5" opacity=".5"/>
+        <circle cx="250" cy="250" r="60" fill="url(#orb-b)"/>
+        <circle cx="250" cy="250" r="14" fill="#78d1ff"/>
+      </svg>
+    </section>
+
+    <!-- LOGO -->
+    <section class="band" data-reveal>
+      <div class="section-head left">
+        <span class="chapter">01 · Logo</span>
+        <h2 class="h2">The lockup.</h2>
+        <p class="section-sub">The wordmark is a custom cut inspired by Omicron — bake it into the image, never re-typeset it in Manrope. If you need the eSIMo name in body copy, use Manrope 800 with tight tracking; the branded lockup stays as the imported file.</p>
+      </div>
+
+      <div class="logo-grid">
+        <div class="logo-stage stage-dark">
+          <img src="assets/logo/logo.webp" alt="eSIMo logo on dark" style="max-height:120px; width:auto; object-fit:contain; filter: brightness(1.05);" />
+          <span class="stage-label">On dark · full lockup, unchanged</span>
+        </div>
+        <div class="logo-stage stage-light">
+          <img src="assets/logo/logo.webp" alt="eSIMo logo on light" style="max-height:120px; width:auto; object-fit:contain;" />
+          <span class="stage-label">On light · same file, sits on Paper Wash #f2f8fc</span>
+        </div>
+      </div>
+
+      <div class="rules-grid">
+        <div class="rules-col glass pad-lg">
+          <h4 class="h4 rules-h rules-do">Do</h4>
+          <ul class="rules-list">
+            <li>Ship the lockup file as-is (<code>assets/logo/logo.webp</code>). It carries the custom wordmark tracking and glyph metrics.</li>
+            <li>On dark chrome, keep the mark unchanged and the wordmark in white.</li>
+            <li>On light chrome, the same file works — the wordmark reads as <b>Deep Navy #071721</b> against paper.</li>
+            <li>Use <b>Primary Blue #1CA4FF</b> for the active-state dot and any accent glow beside the logo.</li>
+            <li>Reserve clear space equal to the mark's own icon height on every side.</li>
+          </ul>
+        </div>
+        <div class="rules-col glass pad-lg">
+          <h4 class="h4 rules-h rules-dont">Don't</h4>
+          <ul class="rules-list">
+            <li>Never re-typeset "eSIMo" in Manrope to look like the wordmark — the shapes are subtly different.</li>
+            <li>Never recolor the wordmark to Primary Blue on light backgrounds. Navy is reserved for the ink.</li>
+            <li>Never place the logo on a photo without the standard scrim (dark linear-gradient from #041015 at 98% down to 14%).</li>
+            <li>Never stretch, skew, drop-shadow, or stroke the mark. It's a flat rounded square.</li>
+            <li>Never swap the mark for an emoji, SIM-card illustration, or signal-bars clip art.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="clearspace glass pad-lg">
+        <div class="clearspace-diag" aria-hidden="true">
+          <div class="cs-box">
+            <div class="cs-inner">
+              <img src="assets/logo/logo.webp" alt="" />
+              <span>eSIMo</span>
+            </div>
+          </div>
+        </div>
+        <div class="clearspace-copy">
+          <span class="eyebrow">Clear space</span>
+          <h4 class="h4">The mark's own height, kept clear on every side.</h4>
+          <p>~35px at nav scale, or 1× the icon width at any scale. No text, buttons, icons, or borders enter that zone.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- COLORS -->
+    <section class="band" data-reveal>
+      <div class="section-head left">
+        <span class="chapter">02 · Colors</span>
+        <h2 class="h2">The palette.</h2>
+        <p class="section-sub">Every color used across esimo.io and the app revamp. Roles first, hexes second — pick by intent, not by hue. Click a hex to copy.</p>
+      </div>
+
+      <div class="palette-group">
+        <span class="palette-label">Brand · Blue</span>
+        <div class="swatches">
+          <div class="swatch" style="--sw:#1CA4FF"><span class="sw-chip"></span><b>Primary Blue</b><code>#1CA4FF</code><em>primary CTA · active nav dot · accent glow · Figma "Blue/Blue"</em></div>
+          <div class="swatch" style="--sw:#18a8ff"><span class="sw-chip"></span><b>Blue Alt</b><code>#18a8ff</code><em>legacy web token · hero glow</em></div>
+          <div class="swatch" style="--sw:#087dcc"><span class="sw-chip"></span><b>Blue Deep</b><code>#087dcc</code><em>hover · pressed states</em></div>
+          <div class="swatch" style="--sw:#4DA3F8"><span class="sw-chip"></span><b>Blue Soft</b><code>#4DA3F8</code><em>Figma "Admin Panel/blue"</em></div>
+          <div class="swatch" style="--sw:#78d1ff"><span class="sw-chip"></span><b>Sky Accent</b><code>#78d1ff</code><em>footer kicker · gradient highlight</em></div>
+          <div class="swatch light" style="--sw:#e6f5ff"><span class="sw-chip"></span><b>Sky Wash</b><code>#e6f5ff</code><em>icon plates · light callouts</em></div>
+          <div class="swatch light" style="--sw:#f2f8fc"><span class="sw-chip"></span><b>Paper Wash</b><code>#f2f8fc</code><em>light section background</em></div>
+        </div>
+      </div>
+
+      <div class="palette-group">
+        <span class="palette-label">Ink · Light Surfaces</span>
+        <div class="swatches">
+          <div class="swatch" style="--sw:#071721"><span class="sw-chip"></span><b>Deep Navy</b><code>#071721</code><em>logo wordmark · nav CTA fill</em></div>
+          <div class="swatch" style="--sw:#0b1a26"><span class="sw-chip"></span><b>Ink</b><code>#0b1a26</code><em>body text</em></div>
+          <div class="swatch" style="--sw:#33505f"><span class="sw-chip"></span><b>Ink Secondary</b><code>#33505f</code><em>supporting text</em></div>
+          <div class="swatch" style="--sw:#526975"><span class="sw-chip"></span><b>Muted</b><code>#526975</code><em>nav links · tertiary UI</em></div>
+        </div>
+      </div>
+
+      <div class="palette-group">
+        <span class="palette-label">Surface · Dark (matches Figma tokens)</span>
+        <div class="swatches">
+          <div class="swatch" style="--sw:#05070a"><span class="sw-chip"></span><b>Night</b><code>#05070a</code><em>deepest surface · business page</em></div>
+          <div class="swatch" style="--sw:#1D1E1F"><span class="sw-chip"></span><b>Bgc Black</b><code>#1D1E1F</code><em>Figma "Black Scale/Bgc black"</em></div>
+          <div class="swatch" style="--sw:#2E2E2E"><span class="sw-chip"></span><b>Cards Black</b><code>#2E2E2E</code><em>Figma "Black Scale/Cards"</em></div>
+          <div class="swatch" style="--sw:#10151b"><span class="sw-chip"></span><b>Night Panel</b><code>#10151b</code><em>cards on the dark web page</em></div>
+          <div class="swatch" style="--sw:#050d13"><span class="sw-chip"></span><b>Footer Night</b><code>#050d13</code><em>global footer background</em></div>
+          <div class="swatch" style="--sw:#081822"><span class="sw-chip"></span><b>Footer Stage</b><code>#081822</code><em>footer CTA card</em></div>
+        </div>
+      </div>
+
+      <div class="palette-group">
+        <span class="palette-label">Status</span>
+        <div class="swatches">
+          <div class="swatch" style="--sw:#12b981"><span class="sw-chip"></span><b>Success Green</b><code>#12b981</code><em>positive · savings · confirmation</em></div>
+          <div class="swatch" style="--sw:#49d391"><span class="sw-chip"></span><b>Success Alt</b><code>#49d391</code><em>business-page success accent</em></div>
+          <div class="swatch" style="--sw:#ffb020"><span class="sw-chip"></span><b>Warning Amber</b><code>#ffb020</code><em>attention · cautions</em></div>
+          <div class="swatch" style="--sw:#ffbd2e"><span class="sw-chip"></span><b>Warning Alt</b><code>#ffbd2e</code><em>business-page warning accent</em></div>
+          <div class="swatch" style="--sw:#e50914"><span class="sw-chip"></span><b>Danger Red</b><code>#e50914</code><em>error · destructive · sparingly</em></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TYPOGRAPHY -->
+    <section class="band" data-reveal>
+      <div class="section-head left">
+        <span class="chapter">03 · Typography</span>
+        <h2 class="h2">Manrope, all the way&nbsp;down.</h2>
+        <p class="section-sub">One family, five weights, tight tracking on display. Google Fonts, requested at 400 – 500 – 600 – 700 – 800. The <b>only</b> exception is the logo wordmark itself — that's an imported lockup, not Manrope re-typeset.</p>
+      </div>
+
+      <div class="type-specimen glass pad-xl">
+        <span class="type-scale">96 · 800 · -.05em</span>
+        <div class="specimen-lg" style="font-weight:800; letter-spacing:-.055em;">Aa</div>
+        <div class="specimen-word">Manrope</div>
+      </div>
+
+      <div class="type-weights">
+        <div class="type-row"><b style="font-weight:400">400 · Regular</b><span style="font-weight:400">The traveler is already on the plane.</span></div>
+        <div class="type-row"><b style="font-weight:500">500 · Medium</b><span style="font-weight:500">The traveler is already on the plane.</span></div>
+        <div class="type-row"><b style="font-weight:600">600 · Semibold</b><span style="font-weight:600">The traveler is already on the plane.</span></div>
+        <div class="type-row"><b style="font-weight:700">700 · Bold</b><span style="font-weight:700">The traveler is already on the plane.</span></div>
+        <div class="type-row"><b style="font-weight:800">800 · Extra&nbsp;Bold</b><span style="font-weight:800; letter-spacing:-.03em">The traveler is already on the plane.</span></div>
+      </div>
+
+      <div class="type-notes">
+        <div class="note glass pad-lg">
+          <span class="eyebrow">Heads-up</span>
+          <h4 class="h4">300 silently falls back to 400.</h4>
+          <p>The Google Fonts request doesn't include weight 300. Any <code>font-weight: 300</code> renders as 400 — the intended contrast never existed. Use a loaded weight, or widen the request.</p>
+        </div>
+        <div class="note glass pad-lg">
+          <span class="eyebrow">Display setting</span>
+          <h4 class="h4">800 + tight negative tracking.</h4>
+          <p>Headings sit at 800 with roughly <b>-.05 to -.07em</b> letter-spacing. Body copy runs 400–500 with default tracking. Eyebrows use 700–800 uppercase with <b>.08–.1em</b>.</p>
+        </div>
+        <div class="note glass pad-lg">
+          <span class="eyebrow">Import</span>
+          <h4 class="h4">One line, five weights.</h4>
+          <pre class="code">&lt;link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;display=swap"&gt;</pre>
+        </div>
+      </div>
+    </section>
+
+    <!-- DOWNLOADS -->
+    <section id="downloads" class="band" data-reveal>
+      <div class="section-head left">
+        <span class="chapter">04 · Downloads</span>
+        <h2 class="h2">Grab the files.</h2>
+        <p class="section-sub">The brand assets that ship with this book, plus the Google Drive folders that hold the full library — logo/fonts/icons, marketing renders, and product screens.</p>
+      </div>
+
+      <!-- Google Drive folders (master files) -->
+      <p class="palette-label">Google Drive · master files</p>
+      <div class="drive-grid">
+        <a class="drive-card" href="https://drive.google.com/open?id=122n5lSiwlGzuFluBZQKrgm7eXeqFN1WU&usp=drive_fs" target="_blank" rel="noopener">
+          <span class="drive-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M3 3h6l2 3H3V3zm10 0h8v6h-8V3zM3 8h18v13H3V8zm2 2v9h14v-9H5z"/></svg>
+          </span>
+          <h4 class="h4">Assets</h4>
+          <p>Logo lockups, fonts, general iconography — the master files behind everything you see here.</p>
+          <span class="drive-cta">Open in Drive →</span>
+        </a>
+        <a class="drive-card" href="https://drive.google.com/open?id=1_NV8M3gqTTD739gyFunuQWyqh2cojLaH&usp=drive_fs" target="_blank" rel="noopener">
+          <span class="drive-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M12 2 4 6v6c0 5 3.5 9.7 8 10 4.5-.3 8-5 8-10V6l-8-4z"/></svg>
+          </span>
+          <h4 class="h4">Marketing</h4>
+          <p>Site renders, launch art, campaign kits — everything that shows up outside the app.</p>
+          <span class="drive-cta">Open in Drive →</span>
+        </a>
+        <a class="drive-card" href="https://drive.google.com/open?id=1XQybj1gVCU6YgjeqiVhmqXLaJ8DS_vHq&usp=drive_fs" target="_blank" rel="noopener">
+          <span class="drive-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M7 2h10a2 2 0 0 1 2 2v16a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2zm5 17a1 1 0 1 0 0 2 1 1 0 0 0 0-2z"/></svg>
+          </span>
+          <h4 class="h4">Product</h4>
+          <p>App screens, exports, mock walkthroughs. The source of truth for what the product actually looks like.</p>
+          <span class="drive-cta">Open in Drive →</span>
+        </a>
+      </div>
+
+      <!-- Figma folders (design files) -->
+      <p class="palette-label" style="margin-top:32px;">Figma · design files</p>
+      <div class="drive-grid">
+        <a class="drive-card" href="https://www.figma.com/design/zu2HVdoUIiAapWUY3gPmXF/App-Revamp" target="_blank" rel="noopener">
+          <span class="drive-icon" aria-hidden="true" style="background:rgba(242,78,30,.14); color:#ff9060;">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M12 12a3 3 0 1 0 0 6 3 3 0 0 0 0-6zm0-6a3 3 0 1 1 0 6 3 3 0 0 1 0-6zM6 3a3 3 0 0 0 0 6h3V3H6zm0 6a3 3 0 1 0 0 6h3V9H6zm12-6a3 3 0 1 1 0 6h-3V3h3z"/></svg>
+          </span>
+          <h4 class="h4">App Revamp</h4>
+          <p>The live design file — every screen, every state, light + night. The source of truth for the product.</p>
+          <span class="drive-cta">Open in Figma →</span>
+        </a>
+        <a class="drive-card" href="https://www.figma.com/files/folder/548170824" target="_blank" rel="noopener">
+          <span class="drive-icon" aria-hidden="true" style="background:rgba(242,78,30,.14); color:#ff9060;">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M3 6a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V6z"/></svg>
+          </span>
+          <h4 class="h4">Marketing</h4>
+          <p>Site pages, launch pieces, ad kits, social. Ship-ready design files for anything marketing needs.</p>
+          <span class="drive-cta">Open folder →</span>
+        </a>
+        <a class="drive-card" href="https://www.figma.com/files/folder/548170935" target="_blank" rel="noopener">
+          <span class="drive-icon" aria-hidden="true" style="background:rgba(242,78,30,.14); color:#ff9060;">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M3 6a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V6z"/></svg>
+          </span>
+          <h4 class="h4">Product</h4>
+          <p>App flows, components, prototypes. Where the interface work happens before it hits code.</p>
+          <span class="drive-cta">Open folder →</span>
+        </a>
+        <a class="drive-card" href="https://www.figma.com/files/folder/548171031" target="_blank" rel="noopener">
+          <span class="drive-icon" aria-hidden="true" style="background:rgba(255,255,255,.06); color:var(--ink-3);">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M4 4h16v4H4V4zm0 6h16v10H4V10zm5 3v2h6v-2H9z"/></svg>
+          </span>
+          <h4 class="h4">Archive</h4>
+          <p>Old passes, deprecated flows, historical explorations. Look here before starting a from-scratch iteration.</p>
+          <span class="drive-cta">Open folder →</span>
+        </a>
+      </div>
+
+      <!-- Local downloads -->
+      <div class="downloads-grid">
+        <a class="dl-card" href="assets/logo/logo.webp" download>
+          <div class="dl-preview dl-preview-dark"><img src="assets/logo/logo.webp" alt="eSIMo logo" style="max-height:120px;" /></div>
+          <div class="dl-meta"><h4 class="h4">Logo lockup</h4><span>logo.webp · 20 KB</span></div>
+        </a>
+        <a class="dl-card" href="assets/logo/mascot.png" download>
+          <div class="dl-preview dl-preview-dark"><img src="assets/logo/mascot.png" alt="Mascot" style="border-radius:22%;" /></div>
+          <div class="dl-meta"><h4 class="h4">Mascot</h4><span>mascot.png · 21 KB</span></div>
+        </a>
+        <a class="dl-card" href="assets/logo/apple-icon.png" download>
+          <div class="dl-preview dl-preview-dark"><img src="assets/logo/apple-icon.png" alt="Apple touch icon" style="border-radius:22%;" /></div>
+          <div class="dl-meta"><h4 class="h4">Apple touch icon</h4><span>apple-icon.png · 180×180</span></div>
+        </a>
+        <a class="dl-card" href="assets/logo/icon.png" download>
+          <div class="dl-preview dl-preview-dark"><img src="assets/logo/icon.png" alt="Icon" /></div>
+          <div class="dl-meta"><h4 class="h4">Square icon</h4><span>icon.png · 512×512</span></div>
+        </a>
+        <a class="dl-card" href="favicon.ico" download>
+          <div class="dl-preview dl-preview-light"><img src="favicon.ico" alt="Favicon" /></div>
+          <div class="dl-meta"><h4 class="h4">Favicon</h4><span>favicon.ico · from esimo.io</span></div>
+        </a>
+        <a class="dl-card" href="assets/logo/mascot-faq.png" download>
+          <div class="dl-preview dl-preview-dark"><img src="assets/logo/mascot-faq.png" alt="FAQ mascot" /></div>
+          <div class="dl-meta"><h4 class="h4">FAQ mascot</h4><span>mascot-faq.png · alt pose</span></div>
+        </a>
+      </div>
+
+      <div class="tokens-card glass pad-lg">
+        <span class="eyebrow">CSS tokens</span>
+        <h4 class="h4">Drop into any eSIMo project.</h4>
+<pre class="code-block">:root {
+  --brand:        #1CA4FF;
+  --brand-deep:   #087dcc;
+  --sky:          #78d1ff;
+  --night:        #05070a;
+  --bgc-black:    #1D1E1F;   /* Figma */
+  --cards-black:  #2E2E2E;   /* Figma */
+  --navy:         #071721;
+  --success:      #12b981;
+  --amber:        #ffb020;
+  --danger:       #e50914;
+  --sans: "Manrope", -apple-system, BlinkMacSystemFont, sans-serif;
+}</pre>
+      </div>
+    </section>
+  </main>
+
+  <div data-footer></div>
+  <script src="chrome.js"></script>
+
+  <!-- Click hex to copy — tiny inline enhancement so brand.html stays self-contained -->
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      document.querySelectorAll(".swatch code").forEach(code => {
+        code.addEventListener("click", async () => {
+          try { await navigator.clipboard.writeText(code.textContent.trim()); } catch { return; }
+          code.classList.add("copied");
+          const orig = code.textContent;
+          code.textContent = "copied";
+          setTimeout(() => { code.classList.remove("copied"); code.textContent = orig; }, 900);
+        });
+      });
+    });
+  </script>
+</body>
+</html>

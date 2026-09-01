@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>eSIMo Design — Tools</title>
+<meta name="description" content="What we design with — AI, image/video, design, ops." />
+<link rel="icon" href="favicon.ico" />
+<link rel="apple-touch-icon" href="assets/logo/apple-icon.png" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="bg-orbs" aria-hidden="true"></div>
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div data-nav></div>
+
+  <main>
+
+    <section class="hero-frame" data-reveal>
+      <div class="chapter-mark">
+        <span class="num">08</span>
+        <span class="label">Tools</span>
+      </div>
+      <h1 class="h1">What we design&nbsp;with.</h1>
+      <p class="lede">The stack, categorized. Pick the sharpest tool for the shot, then get out of your own way.</p>
+      <svg class="hero-frame-art" viewBox="0 0 500 500" fill="none" aria-hidden="true">
+        <defs>
+          <linearGradient id="tile-l" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0%"  stop-color="#1CA4FF" stop-opacity=".22"/>
+            <stop offset="100%" stop-color="#1CA4FF" stop-opacity=".06"/>
+          </linearGradient>
+        </defs>
+        <!-- Stacked cards -->
+        <g stroke="#78d1ff" stroke-width="1.5">
+          <rect x="80"  y="140" width="240" height="140" rx="20" opacity=".28" fill="none"/>
+          <rect x="140" y="185" width="240" height="140" rx="20" opacity=".5" fill="url(#tile-l)"/>
+          <rect x="200" y="230" width="240" height="140" rx="20" opacity=".85" fill="url(#tile-l)"/>
+        </g>
+        <!-- Detail dots inside the front tile -->
+        <g fill="#78d1ff">
+          <circle cx="230" cy="270" r="4"/>
+          <circle cx="255" cy="270" r="4" opacity=".7"/>
+          <circle cx="280" cy="270" r="4" opacity=".45"/>
+        </g>
+        <line x1="230" y1="300" x2="410" y2="300" stroke="#78d1ff" stroke-width="1.5" opacity=".5"/>
+        <line x1="230" y1="320" x2="380" y2="320" stroke="#78d1ff" stroke-width="1.5" opacity=".35"/>
+      </svg>
+    </section>
+
+    <section class="band band-tight" data-reveal>
+      <div id="toolsGrid" class="tools-groups"></div>
+    </section>
+
+  </main>
+
+  <div data-footer></div>
+  <script src="chrome.js"></script>
+  <script>
+    const TOOL_GROUPS = [
+      {
+        label: "AI Assistants",
+        tools: [
+          { name: "Claude",      slug: "claude",     purpose: "Think through copy, flows, and product decisions.",                  url: "https://claude.ai" },
+          { name: "ChatGPT",     slug: "openai",     purpose: "Second-opinion drafting, research, and quick brainstorms.",           url: "https://chatgpt.com" },
+          { name: "Cursor",      slug: "cursor",     purpose: "AI-native IDE for when a change wants a real editor.",               url: "https://cursor.com" },
+          { name: "Claude Code", slug: "anthropic",  purpose: "Ship UI changes to the static site from the terminal with an agent.", url: "https://claude.com/claude-code" },
+        ],
+      },
+      {
+        label: "Image & Video Generation",
+        tools: [
+          { name: "ChatGPT (Image)", slug: "openai",     purpose: "On-brand illustrations and quick concept art via DALL-E.", url: "https://chatgpt.com" },
+          { name: "Midjourney",      slug: "",           purpose: "Hero imagery and stylised marketing visuals.",              url: "https://midjourney.com" },
+          { name: "Kling",           slug: "kuaishou",   purpose: "Turn stills into short animated shots for social loops.",  url: "https://klingai.com" },
+          { name: "Runway",          slug: "",           purpose: "Video generation, edits, and background clean-up.",         url: "https://runwayml.com" },
+          { name: "ElevenLabs",      slug: "elevenlabs", purpose: "Voiceovers for explainers and demo walkthroughs.",          url: "https://elevenlabs.io" },
+        ],
+      },
+      {
+        label: "Design",
+        tools: [
+          { name: "Figma",  slug: "figma",  purpose: "Draft screens, run design reviews, hand off specs.", url: "https://figma.com" },
+          { name: "Framer", slug: "framer", purpose: "Prototype interactive flows and publish microsites.", url: "https://framer.com" },
+        ],
+      },
+      {
+        label: "Handoff & Ops",
+        tools: [
+          { name: "GitHub", slug: "github", purpose: "Where the site's code lives and PRs get reviewed.",              url: "https://github.com" },
+          { name: "Vercel", slug: "vercel", purpose: "Auto-deploys every push; previews per PR; production URL.",       url: "https://vercel.com" },
+        ],
+      },
+    ];
+
+    const iconUrl = slug => `https://api.iconify.design/simple-icons/${slug}.svg`;
+    const root = document.getElementById("toolsGrid");
+    for (const g of TOOL_GROUPS) {
+      const wrap = document.createElement("div");
+      const label = document.createElement("span");
+      label.className = "tools-group-label";
+      label.textContent = g.label;
+      wrap.append(label);
+      const grid = document.createElement("div");
+      grid.className = "tools-grid";
+      for (const t of g.tools) {
+        const a = document.createElement("a");
+        a.className = "tool-card";
+        a.href = t.url; a.target = "_blank"; a.rel = "noopener";
+        a.innerHTML = `
+          <div class="tool-icon">${t.slug ? `<img src="${iconUrl(t.slug)}" alt="" />` : `<span class="tool-icon-fallback">${t.name.slice(0,2)}</span>`}</div>
+          <div class="tool-body">
+            <h4 class="h4">${t.name}</h4>
+            <p>${t.purpose}</p>
+          </div>
+        `;
+        const img = a.querySelector("img");
+        if (img) img.addEventListener("error", () => {
+          img.parentElement.innerHTML = `<span class="tool-icon-fallback">${t.name.slice(0,2)}</span>`;
+        });
+        grid.append(a);
+      }
+      wrap.append(grid);
+      root.append(wrap);
+    }
+  </script>
+</body>
+</html>

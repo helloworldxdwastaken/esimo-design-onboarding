@@ -1,0 +1,297 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>eSIMo Design — Imagery</title>
+<meta name="description" content="How we prompt, what we don't touch, and every kind of image the site ships." />
+<link rel="icon" href="favicon.ico" />
+<link rel="apple-touch-icon" href="assets/logo/apple-icon.png" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="bg-orbs" aria-hidden="true"></div>
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div data-nav></div>
+
+  <main>
+
+    <section class="hero-frame" data-reveal>
+      <div class="chapter-mark">
+        <span class="num">09</span>
+        <span class="label">Imagery</span>
+      </div>
+      <h1 class="h1">Art we prompt,<br />not photograph.</h1>
+      <p class="lede">Every illustration on the site is generated — ChatGPT for concept art, Midjourney for hero shots, Kling for motion. The rules exist so it still reads as one brand — and doesn't put us on the wrong side of a trademark.</p>
+      <svg class="hero-frame-art" viewBox="0 0 500 500" fill="none" aria-hidden="true">
+        <defs>
+          <radialGradient id="orb-i" cx="50%" cy="50%" r="50%">
+            <stop offset="0%" stop-color="#78d1ff" stop-opacity="1"/>
+            <stop offset="60%" stop-color="#1CA4FF" stop-opacity=".55"/>
+            <stop offset="100%" stop-color="#1CA4FF" stop-opacity="0"/>
+          </radialGradient>
+        </defs>
+        <!-- Aperture blades — 3 rotated hexagons -->
+        <g stroke="#78d1ff" fill="none" stroke-width="1.5" opacity=".55">
+          <polygon points="250,90 380,170 380,330 250,410 120,330 120,170"/>
+        </g>
+        <g stroke="#1CA4FF" fill="none" stroke-width="1.5" opacity=".7" transform="rotate(30 250 250)">
+          <polygon points="250,150 330,210 330,290 250,350 170,290 170,210"/>
+        </g>
+        <g stroke="#78d1ff" fill="#1CA4FF" fill-opacity=".12" stroke-width="1.5" opacity=".9" transform="rotate(60 250 250)">
+          <polygon points="250,190 300,220 300,280 250,310 200,280 200,220"/>
+        </g>
+        <!-- Center -->
+        <circle cx="250" cy="250" r="26" fill="url(#orb-i)"/>
+        <circle cx="250" cy="250" r="6"  fill="#ffffff"/>
+      </svg>
+    </section>
+
+    <!-- FIGMA SHOWCASE -->
+    <section class="band band-tight" data-reveal>
+      <div class="section-head left">
+        <span class="chapter">01 · The app we're designing</span>
+        <h2 class="h2">Product surface, source of truth.</h2>
+        <p class="section-sub">The App Revamp in Figma — light and dark passes, every screen state. If a marketing render doesn't feel like this, it doesn't ship.</p>
+      </div>
+      <div class="showcase">
+        <img src="assets/figma/app-revamp.png" alt="eSIMo App Revamp — full Figma frame" />
+        <div class="showcase-cap">
+          <h4 class="h4">App Revamp · Figma</h4>
+          <span>Two rows: light pass on top, night pass on bottom · <a href="https://www.figma.com/design/zu2HVdoUIiAapWUY3gPmXF/App-Revamp?node-id=21-1275" target="_blank" rel="noopener" style="color:var(--sky); text-decoration:none;">Open in Figma →</a></span>
+        </div>
+      </div>
+
+    </section>
+
+    <!-- RULES -->
+    <section class="band" data-reveal>
+      <div class="section-head left">
+        <span class="chapter">02 · The house rules</span>
+        <h2 class="h2">Do — and don't.</h2>
+      </div>
+      <div class="imagery-grid">
+        <article class="rule-card glass pad-lg rule-yes">
+          <span class="rule-tag">Do</span>
+          <h4 class="h4">Match the palette we already ship.</h4>
+          <p>Deep navy, night, one electric blue (<code>#1CA4FF</code>), sky accent. New art has to feel like it belongs on <a href="https://esimo.io" target="_blank" rel="noopener">esimo.io</a>, not stock.</p>
+        </article>
+        <article class="rule-card glass pad-lg rule-yes">
+          <span class="rule-tag">Do</span>
+          <h4 class="h4">Export .webp alongside .png.</h4>
+          <p>See <code>assets/business/dash/</code> in the site repo for the naming pattern. Vercel serves whichever the browser asks for; both need to exist.</p>
+        </article>
+        <article class="rule-card glass pad-lg rule-yes">
+          <span class="rule-tag">Do</span>
+          <h4 class="h4">Re-encode video before shipping.</h4>
+          <p>Source clips are wildly over-encoded (a 10-second 936×850 was 12.6 MB). Always run <code>ffmpeg</code> — recipe is in <code>PROJECT_MEMORY.md</code>.</p>
+        </article>
+
+        <article class="rule-card glass pad-lg rule-no">
+          <span class="rule-tag">Don't</span>
+          <h4 class="h4">Never generate a certification mark.</h4>
+          <p>SOC 2, ISO 27001, GDPR — controlled marks. An AI lookalike is a legal problem, not a placeholder. Ship as a typographic card with self-authored abstract iconography until real badge assets land.</p>
+        </article>
+        <article class="rule-card glass pad-lg rule-no">
+          <span class="rule-tag">Don't</span>
+          <h4 class="h4">Never generate a third-party company logo.</h4>
+          <p>Same reason. And never put invented company names on the site as "trusted by" — it reads as a customer claim we can't back.</p>
+        </article>
+        <article class="rule-card glass pad-lg rule-no">
+          <span class="rule-tag">Don't</span>
+          <h4 class="h4">Never re-encode the shipped cut.</h4>
+          <p>Always re-encode from the original master. The compressed public version has lost detail — running <code>ffmpeg</code> on it just compounds the damage.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- PROMPT GUIDE -->
+    <section class="band" data-reveal>
+      <div class="section-head left">
+        <span class="chapter">03 · Prompt guide</span>
+        <h2 class="h2">How we ask for the look.</h2>
+        <p class="section-sub">Six patterns that produce on-brand art. Each card is a real example currently in the site or the app, plus the shape of the prompt that gets there. Adjust the subject, keep the descriptors.</p>
+      </div>
+
+      <div class="prompt-grid">
+
+        <article class="prompt-card">
+          <div class="prompt-preview"><img src="assets/imagery/hero-travelers.webp" alt="Two travelers on a plane, warm light" /></div>
+          <div class="prompt-body">
+            <span class="prompt-tag">01 · Traveler photography</span>
+            <h4 class="h4">Warm cabin, honest faces.</h4>
+            <p>Real-looking travelers, not models. Golden hour, medium film grain. The mood we want is <em>a good trip is about to happen</em>.</p>
+            <pre>Editorial travel photo of [subject] on a plane / train / at an airport gate.
+Warm golden-hour light coming through a window. Shallow depth of field.
+Muted colour grade — no oversaturated blues. Kodak Portra 400 look.
+Natural expression, mid-conversation, not posed. 3:2 frame.</pre>
+            <span class="prompt-model">Midjourney · v6 · --style raw</span>
+          </div>
+        </article>
+
+        <article class="prompt-card">
+          <div class="prompt-preview"><img src="assets/imagery/generated/hero-globe.png" alt="Globe with routes glowing" /></div>
+          <div class="prompt-body">
+            <span class="prompt-tag">02 · Coverage / connectivity</span>
+            <h4 class="h4">Globe, glowing routes.</h4>
+            <p>Anything that says "we work everywhere". Deep night background, electric blue routes arcing between continents.</p>
+            <pre>3D render of a stylised globe on a deep navy background (#05070a).
+Curved connectivity lines glowing electric blue (#1CA4FF) between city dots.
+Soft ambient rim light. Volumetric glow. No text, no country labels.
+Studio product-shot lighting. 4K, matte finish. 16:10.</pre>
+            <span class="prompt-model">ChatGPT (Image) · DALL-E 3</span>
+          </div>
+        </article>
+
+        <article class="prompt-card">
+          <div class="prompt-preview"><img src="assets/imagery/local-esim.webp" alt="Local scene with SIM UI" /></div>
+          <div class="prompt-body">
+            <span class="prompt-tag">03 · Product-in-place</span>
+            <h4 class="h4">App overlay on a local scene.</h4>
+            <p>The phone screen sits inside the moment it's for. Café in Lisbon, plaza in Tokyo — a real place, the app in-hand.</p>
+            <pre>Hand holding an iPhone in [location] at [time of day].
+Screen shows the eSIMo app UI — dark background, one #1CA4FF button.
+Background is real environment, soft blur, warm ambient light.
+Photographic — no illustration on the screen. Shot from over-the-shoulder.
+16:9 or 3:2.</pre>
+            <span class="prompt-model">Midjourney · v6 · ChatGPT for the UI overlay</span>
+          </div>
+        </article>
+
+        <article class="prompt-card">
+          <div class="prompt-preview"><img src="assets/imagery/business-hero.webp" alt="Business dashboard scene" /></div>
+          <div class="prompt-body">
+            <span class="prompt-tag">04 · Business / dashboard</span>
+            <h4 class="h4">Dark chrome, one accent, no chartjunk.</h4>
+            <p>For B2B pages. Feels like the admin console someone will actually use — quiet, capable, one glow.</p>
+            <pre>Isometric 3D render of a dashboard UI floating over a dark navy surface.
+Muted whites, single #1CA4FF accent on the primary chart.
+Rounded panels, soft drop shadow, subtle grid on the floor.
+No people, no logos. Ambient blue rim light. 16:9.</pre>
+            <span class="prompt-model">ChatGPT (Image) · or Midjourney v6</span>
+          </div>
+        </article>
+
+        <article class="prompt-card">
+          <div class="prompt-preview"><img src="assets/imagery/footer-landscape.webp" alt="Atmospheric night landscape" /></div>
+          <div class="prompt-body">
+            <span class="prompt-tag">05 · Atmospheric backdrop</span>
+            <h4 class="h4">Night landscape, plane on the horizon.</h4>
+            <p>Full-bleed hero or footer. Mood over subject. Everything reads as an eSIMo scene without labelling.</p>
+            <pre>Wide cinematic night landscape — coastline, mountain, or city skyline —
+under a deep gradient sky from #041015 at top to #1CA4FF haze at horizon.
+Silhouette of a plane's contrail arcing across the frame. Subtle stars.
+Low-noise, moody, no text. 21:9.</pre>
+            <span class="prompt-model">Midjourney · v6 · --ar 21:9</span>
+          </div>
+        </article>
+
+        <article class="prompt-card">
+          <div class="prompt-preview"><img src="assets/imagery/benefit-global.webp" alt="Motion loop concept" /></div>
+          <div class="prompt-body">
+            <span class="prompt-tag">06 · Motion loop (Kling)</span>
+            <h4 class="h4">Turn a still into 4 seconds.</h4>
+            <p>For social loops and site accents. Kling gives us short cinemagraph-style motion from a hero still.</p>
+            <pre>Start from the still. Motion: subtle parallax on the background,
+one element (steam / cloud / route line) drifts left to right.
+No zoom bigger than 1.03×. No new subjects entering frame.
+Loop-safe: end frame matches start. 4 seconds, 24fps.</pre>
+            <span class="prompt-model">Kling · Image-to-Video · loop mode</span>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- LIBRARY — split by mood: business (dark cyber) + app (plastic / warm) -->
+    <section class="band band-tight" data-reveal>
+      <div class="section-head left">
+        <span class="chapter">04 · Business style</span>
+        <h2 class="h2">Dark. Blue. Cyber.</h2>
+        <p class="section-sub">The B2B tone — deep navy, one electric-blue accent, glass and product-render lighting. Use for anything that lives on the for-business page, in enterprise decks, or in partner materials.</p>
+      </div>
+    </section>
+
+    <div class="marquee slow" data-reveal aria-label="Business-style imagery reel">
+      <div class="marquee-track" id="marqueeBusiness"></div>
+    </div>
+
+    <section class="band band-tight" data-reveal>
+      <div class="section-head left">
+        <span class="chapter">05 · App style</span>
+        <h2 class="h2">Plastic. Warm. Playful.</h2>
+        <p class="section-sub">The consumer tone — the mascot in the wild, 3D toy-plastic renders, warm travel photography. Use for the app itself, the marketing homepage, and creator campaigns.</p>
+      </div>
+    </section>
+
+    <div class="marquee reverse" data-reveal aria-label="App-style imagery reel">
+      <div class="marquee-track" id="marqueeApp"></div>
+    </div>
+
+  </main>
+
+  <div data-footer></div>
+  <script src="chrome.js"></script>
+  <script>
+    // Two reels — split by tone. Each list is emitted TWICE so the CSS -50%
+    // translate lands on a matching frame for a seamless loop.
+    const REEL_BUSINESS = [
+      { src: "assets/imagery/generated/hero-orb.png",       alt: "Generated — orb" },
+      { src: "assets/imagery/business-hero.webp",           alt: "Business hero" },
+      { src: "assets/imagery/generated/hero-globe.png",     alt: "Generated — glass globe" },
+      { src: "assets/imagery/platform-bg.webp",             alt: "Platform background" },
+      { src: "assets/imagery/generated/hero-dashboard.png", alt: "Generated — dashboard panel" },
+      { src: "assets/imagery/bizend-art.webp",              alt: "Biz end art" },
+      { src: "assets/imagery/generated/hero-landscape.png", alt: "Generated — night landscape" },
+      { src: "assets/imagery/faq-band.webp",                alt: "FAQ band" },
+      { src: "assets/imagery/footer-landscape.webp",        alt: "Footer landscape" },
+    ];
+    const REEL_APP = [
+      { src: "assets/figma/app-revamp.png",                 alt: "App Revamp full frame" },
+      { src: "assets/figma/mascot/mascot-05.png",           alt: "Mascot — traveler" },
+      { src: "assets/imagery/hero-travelers.webp",          alt: "Travelers hero" },
+      { src: "assets/figma/mascot/mascot-07.png",           alt: "Mascot — landmarks" },
+      { src: "assets/figma/screen-1.png",                   alt: "App screen" },
+      { src: "assets/figma/mascot/mascot-09.png",           alt: "Mascot — beach" },
+      { src: "assets/imagery/plane.png",                    alt: "Plane connect" },
+      { src: "assets/figma/mascot/mascot-13.png",           alt: "Mascot — globe & plane" },
+      { src: "assets/imagery/generated/hero-cabin.png",     alt: "Generated — plane cabin" },
+      { src: "assets/imagery/help.png",                     alt: "Help that helps" },
+      { src: "assets/figma/mascot/mascot-15.png",           alt: "Mascot — checklist" },
+      { src: "assets/figma/screen-2.png",                   alt: "App screen" },
+      { src: "assets/imagery/digital.png",                  alt: "Digital by nature" },
+      { src: "assets/figma/mascot/mascot-16.png",           alt: "Mascot — phone & continents" },
+      { src: "assets/imagery/benefit-global.webp",          alt: "Benefit global" },
+      { src: "assets/figma/mascot/mascot-10.png",           alt: "Mascot — pose" },
+      { src: "assets/figma/screen-4.png",                   alt: "App screen" },
+      { src: "assets/imagery/benefit-cashback.webp",        alt: "Benefit cashback" },
+      { src: "assets/figma/mascot/mascot-20.png",           alt: "Mascot — pose" },
+      { src: "assets/imagery/local-esim.webp",              alt: "Local eSIM" },
+      { src: "assets/imagery/generated/hero-street.png",    alt: "Generated — street at dusk" },
+      { src: "assets/figma/mascot/mascot-17.png",           alt: "Mascot — social orbit" },
+      { src: "assets/figma/screen-5.png",                   alt: "App screen" },
+      { src: "assets/figma/mascot/mascot-11.png",           alt: "Mascot — used SIMs" },
+      { src: "assets/figma/mascot/mascot-12.png",           alt: "Mascot — flow" },
+      { src: "assets/figma/screen-6.png",                   alt: "App screen" },
+      { src: "assets/figma/mascot/mascot-08.png",           alt: "Mascot — second number" },
+      { src: "assets/figma/mascot/mascot-18.png",           alt: "Mascot — pose" },
+      { src: "assets/figma/mascot/mascot-19.png",           alt: "Mascot — pose" },
+      { src: "assets/imagery/creators-hero.webp",           alt: "Creators hero" },
+      { src: "assets/figma/mascot/mascot-06.png",           alt: "Mascot — first timer" },
+    ];
+    function fill(id, list) {
+      const t = document.getElementById(id);
+      if (!t) return;
+      const html = list.map(i =>
+        `<div class="marquee-item"><img src="${i.src}" alt="${i.alt}" /></div>`
+      ).join("");
+      t.innerHTML = html + html;
+    }
+    fill("marqueeBusiness", REEL_BUSINESS);
+    fill("marqueeApp", REEL_APP);
+  </script>
+</body>
+</html>
