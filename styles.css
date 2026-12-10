@@ -283,6 +283,7 @@ a.chip--solid:active { transform: scale(0.97); }
 a.tool:hover { transform: translateY(-3px); }
 .tool .name { display: flex; align-items: center; gap: 12px; font-size: 26px; font-weight: 800; letter-spacing: -0.02em; line-height: 1.15; }
 .tool .name img { width: 28px; height: 28px; flex: none; }
+.tool .name img[src$=".png"] { border-radius: 8px; }
 .mono { width: 28px; height: 28px; border-radius: 8px; background: var(--wash); color: var(--brand-deep); font-size: 15px; font-weight: 800; display: grid; place-items: center; flex: none; }
 .tool p { color: var(--ink-2); font-weight: 500; }
 .feature { display: flex; flex-direction: column; justify-content: space-between; gap: 20px; background: var(--surface); border-radius: 28px; padding: 28px; }
@@ -290,7 +291,8 @@ a.tool:hover { transform: translateY(-3px); }
 .page-card { display: flex; flex-direction: column; gap: 20px; }
 .page-card .top { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
 .page-card .h3 { display: flex; align-items: center; gap: 10px; }
-.flag { font-family: "Apple Color Emoji", "Segoe UI Emoji", "Noto Color Emoji", sans-serif; }
+.flag { width: 32px; height: 24px; border-radius: 5px; object-fit: cover; flex: none; vertical-align: -3px; box-shadow: 0 0 0 1px rgba(28, 37, 46, .12); }
+.flag--icon { width: 30px; height: 30px; box-shadow: none; border-radius: 0; margin-left: 0; }
 .page-card .url { font-size: 15px; font-weight: 500; color: var(--ink-2); word-break: break-all; }
 .page-card .btn { align-self: flex-start; }
 .steps { display: grid; grid-template-columns: repeat(5, 1fr); gap: 16px; margin-top: 36px; }
