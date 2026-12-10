@@ -1,130 +1,135 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-<title>eSIMo Design — Tools</title>
-<meta name="description" content="What we design with — AI, image/video, design, ops." />
-<link rel="icon" href="favicon.ico" />
-<link rel="apple-touch-icon" href="assets/logo/apple-icon.png" />
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" />
-<link rel="stylesheet" href="styles.css" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>eSIMo Design — tools</title>
+  <meta name="description" content="The AI, design and build tools the eSIMo design team uses, and how a landing page gets made.">
+  <link rel="icon" href="favicon.png">
+  <link rel="apple-touch-icon" href="assets/brand/apple-touch-icon.png">
+  <link rel="preload" href="assets/fonts/manrope-800.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <div class="bg-orbs" aria-hidden="true"></div>
-  <div class="bg-grid" aria-hidden="true"></div>
-  <div data-nav></div>
+<div data-nav></div>
 
-  <main>
+<main>
+  <section class="page-head">
+    <div class="wrap">
+      <h1 class="h1">The tools we use</h1>
+      <p class="lede">One workspace for AI, one for image, video and voice, then the usual design and build tools. Pick the sharpest one for the job.</p>
+    </div>
+  </section>
 
-    <section class="hero-frame" data-reveal>
-      <div class="chapter-mark">
-        <span class="num">08</span>
-        <span class="label">Tools</span>
+  <section class="section" style="padding-top:8px;padding-bottom:72px">
+    <div class="wrap">
+      <div class="group" style="margin-top:0">
+        <h2 class="h2 h2--s titlerow"><img class="ico" src="assets/icons/wand.png" alt="">Our workspaces</h2>
+        <div class="grid grid-2">
+          <article class="feature">
+            <div><h3 class="h3" style="font-size:32px">Asta</h3><p>Our AI workspace: chat, project tasks, files and connected services like Figma and Google Drive in one place.</p></div>
+            <div class="btn-row"><a class="btn btn--brand" href="https://asta.veroxstudio.com" target="_blank" rel="noopener">Open Asta</a></div>
+          </article>
+          <article class="feature">
+            <div><h3 class="h3" style="font-size:32px">Highfield</h3><p>Image and video generation, and voice. Voice also runs through Voicelabs.</p></div>
+            <div class="btn-row"><a class="btn btn--dark" href="https://highfield.veroxstudio.com" target="_blank" rel="noopener">Open Highfield</a><a class="btn btn--wash" href="https://voicelabs.veroxstudio.com" target="_blank" rel="noopener">Open Voicelabs</a></div>
+          </article>
+        </div>
       </div>
-      <h1 class="h1">What we design&nbsp;with.</h1>
-      <p class="lede">The stack, categorized. Pick the sharpest tool for the shot, then get out of your own way.</p>
-      <svg class="hero-frame-art" viewBox="0 0 500 500" fill="none" aria-hidden="true">
-        <defs>
-          <linearGradient id="tile-l" x1="0" y1="0" x2="1" y2="1">
-            <stop offset="0%"  stop-color="#1CA4FF" stop-opacity=".22"/>
-            <stop offset="100%" stop-color="#1CA4FF" stop-opacity=".06"/>
-          </linearGradient>
-        </defs>
-        <!-- Stacked cards -->
-        <g stroke="#78d1ff" stroke-width="1.5">
-          <rect x="80"  y="140" width="240" height="140" rx="20" opacity=".28" fill="none"/>
-          <rect x="140" y="185" width="240" height="140" rx="20" opacity=".5" fill="url(#tile-l)"/>
-          <rect x="200" y="230" width="240" height="140" rx="20" opacity=".85" fill="url(#tile-l)"/>
-        </g>
-        <!-- Detail dots inside the front tile -->
-        <g fill="#78d1ff">
-          <circle cx="230" cy="270" r="4"/>
-          <circle cx="255" cy="270" r="4" opacity=".7"/>
-          <circle cx="280" cy="270" r="4" opacity=".45"/>
-        </g>
-        <line x1="230" y1="300" x2="410" y2="300" stroke="#78d1ff" stroke-width="1.5" opacity=".5"/>
-        <line x1="230" y1="320" x2="380" y2="320" stroke="#78d1ff" stroke-width="1.5" opacity=".35"/>
-      </svg>
-    </section>
 
-    <section class="band band-tight" data-reveal>
-      <div id="toolsGrid" class="tools-groups"></div>
-    </section>
+      <div class="group">
+        <h2 class="h2 h2--s titlerow"><img class="ico" src="assets/icons/robot.png" alt="">AI assistants</h2>
+        <div class="grid grid-4">
+          <a class="tool" href="https://claude.ai" target="_blank" rel="noopener"><span class="name"><img src="assets/tools/claude.svg" alt="">Claude</span><p>Think through copy, flows and product decisions.</p></a>
+          <a class="tool" href="https://chatgpt.com" target="_blank" rel="noopener"><span class="name"><img src="assets/tools/openai.svg" alt="">ChatGPT</span><p>Second-opinion drafting and quick research.</p></a>
+          <a class="tool" href="https://cursor.com" target="_blank" rel="noopener"><span class="name"><img src="assets/tools/cursor.svg" alt="">Cursor</span><p>AI-native editor for when a change needs real code.</p></a>
+          <a class="tool" href="https://claude.com/claude-code" target="_blank" rel="noopener"><span class="name"><img src="assets/tools/claude.svg" alt="">Claude Code</span><p>Ship UI changes to the static site from the terminal.</p></a>
+        </div>
+      </div>
 
-  </main>
+      <div class="group">
+        <h2 class="h2 h2--s titlerow"><img class="ico" src="assets/icons/clapper.png" alt="">Image, video and voice</h2>
+        <div class="grid grid-4">
+          <a class="tool" href="https://midjourney.com" target="_blank" rel="noopener"><span class="name"><img src="assets/tools/midjourney.svg" alt="">Midjourney</span><p>Hero imagery and stylised marketing visuals.</p></a>
+          <a class="tool" href="https://klingai.com" target="_blank" rel="noopener"><span class="name"><img src="assets/tools/kling.svg" alt="">Kling</span><p>Turn stills into short animated shots for social loops.</p></a>
+          <a class="tool" href="https://runwayml.com" target="_blank" rel="noopener"><span class="name"><img src="assets/tools/runway.svg" alt="">Runway</span><p>Video generation, edits and background clean-up.</p></a>
+          <a class="tool" href="https://elevenlabs.io" target="_blank" rel="noopener"><span class="name"><img src="assets/tools/elevenlabs.svg" alt="">ElevenLabs</span><p>Voiceovers for explainers and demo walkthroughs.</p></a>
+        </div>
+      </div>
 
-  <div data-footer></div>
-  <script src="chrome.js"></script>
-  <script>
-    const TOOL_GROUPS = [
-      {
-        label: "AI Assistants",
-        tools: [
-          { name: "Claude",      slug: "claude",     purpose: "Think through copy, flows, and product decisions.",                  url: "https://claude.ai" },
-          { name: "ChatGPT",     slug: "openai",     purpose: "Second-opinion drafting, research, and quick brainstorms.",           url: "https://chatgpt.com" },
-          { name: "Cursor",      slug: "cursor",     purpose: "AI-native IDE for when a change wants a real editor.",               url: "https://cursor.com" },
-          { name: "Claude Code", slug: "anthropic",  purpose: "Ship UI changes to the static site from the terminal with an agent.", url: "https://claude.com/claude-code" },
-        ],
-      },
-      {
-        label: "Image & Video Generation",
-        tools: [
-          { name: "ChatGPT (Image)", slug: "openai",     purpose: "On-brand illustrations and quick concept art via DALL-E.", url: "https://chatgpt.com" },
-          { name: "Midjourney",      slug: "",           purpose: "Hero imagery and stylised marketing visuals.",              url: "https://midjourney.com" },
-          { name: "Kling",           slug: "kuaishou",   purpose: "Turn stills into short animated shots for social loops.",  url: "https://klingai.com" },
-          { name: "Runway",          slug: "",           purpose: "Video generation, edits, and background clean-up.",         url: "https://runwayml.com" },
-          { name: "ElevenLabs",      slug: "elevenlabs", purpose: "Voiceovers for explainers and demo walkthroughs.",          url: "https://elevenlabs.io" },
-        ],
-      },
-      {
-        label: "Design",
-        tools: [
-          { name: "Figma",  slug: "figma",  purpose: "Draft screens, run design reviews, hand off specs.", url: "https://figma.com" },
-          { name: "Framer", slug: "framer", purpose: "Prototype interactive flows and publish microsites.", url: "https://framer.com" },
-        ],
-      },
-      {
-        label: "Handoff & Ops",
-        tools: [
-          { name: "GitHub", slug: "github", purpose: "Where the site's code lives and PRs get reviewed.",              url: "https://github.com" },
-          { name: "Vercel", slug: "vercel", purpose: "Auto-deploys every push; previews per PR; production URL.",       url: "https://vercel.com" },
-        ],
-      },
-    ];
+      <div class="group">
+        <h2 class="h2 h2--s titlerow"><img class="ico" src="assets/icons/tools.png" alt="">Design and build</h2>
+        <div class="grid grid-4">
+          <a class="tool" href="https://figma.com" target="_blank" rel="noopener"><span class="name"><img src="assets/tools/figma.svg" alt="">Figma</span><p>Draft screens, run design reviews, hand off specs.</p></a>
+          <a class="tool" href="https://framer.com" target="_blank" rel="noopener"><span class="name"><img src="assets/tools/framer.svg" alt="">Framer</span><p>Prototype interactive flows and publish microsites.</p></a>
+          <a class="tool" href="https://builder.io" target="_blank" rel="noopener"><span class="name"><span class="mono">B</span>Builder.io</span><p>Where the landing pages are built and published.</p></a>
+          <a class="tool" href="https://vercel.com" target="_blank" rel="noopener"><span class="name"><img src="assets/tools/github.svg" alt="">GitHub, Vercel</span><p>Site code and PRs on GitHub, automatic deploys on Vercel.</p></a>
+        </div>
+      </div>
 
-    const iconUrl = slug => `https://api.iconify.design/simple-icons/${slug}.svg`;
-    const root = document.getElementById("toolsGrid");
-    for (const g of TOOL_GROUPS) {
-      const wrap = document.createElement("div");
-      const label = document.createElement("span");
-      label.className = "tools-group-label";
-      label.textContent = g.label;
-      wrap.append(label);
-      const grid = document.createElement("div");
-      grid.className = "tools-grid";
-      for (const t of g.tools) {
-        const a = document.createElement("a");
-        a.className = "tool-card";
-        a.href = t.url; a.target = "_blank"; a.rel = "noopener";
-        a.innerHTML = `
-          <div class="tool-icon">${t.slug ? `<img src="${iconUrl(t.slug)}" alt="" />` : `<span class="tool-icon-fallback">${t.name.slice(0,2)}</span>`}</div>
-          <div class="tool-body">
-            <h4 class="h4">${t.name}</h4>
-            <p>${t.purpose}</p>
-          </div>
-        `;
-        const img = a.querySelector("img");
-        if (img) img.addEventListener("error", () => {
-          img.parentElement.innerHTML = `<span class="tool-icon-fallback">${t.name.slice(0,2)}</span>`;
-        });
-        grid.append(a);
-      }
-      wrap.append(grid);
-      root.append(wrap);
-    }
-  </script>
+      <div class="group">
+        <h2 class="h2 h2--s titlerow"><img class="ico" src="assets/icons/clipboard.png" alt="">Planning</h2>
+        <div class="grid grid-4">
+          <a class="tool" href="https://trello.com/b/GsHU2c2j/esimo" target="_blank" rel="noopener"><span class="name"><img src="assets/tools/trello.svg" alt="">Trello</span><p>Task boards for the team.</p></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="landing" style="padding-top:24px">
+    <div class="wrap">
+      <h2 class="h2 h2--m titlerow"><img class="ico" src="assets/icons/globe.png" alt="">Landing pages</h2>
+      <p class="lede" style="margin-top:12px">The website and landing pages are one thing: every page lives on esimo.io, and campaign pages sit under /lp. They are built in Builder.io, one page per language.</p>
+      <div class="grid grid-3" style="margin-top:28px">
+        <article class="card page-card">
+          <div class="top"><h3 class="h3"><span class="flag">🇬🇧</span>English eSIM page</h3><span class="tag">LTR</span></div>
+          <p class="url">esimo.io/lp/englishlp/eng?cur=USD</p>
+          <a class="btn btn--dark" href="https://esimo.io/lp/englishlp/eng?cur=USD" target="_blank" rel="noopener">Open page</a>
+        </article>
+        <article class="card page-card">
+          <div class="top"><h3 class="h3"><span class="flag">🇮🇱</span>Hebrew</h3><span class="tag tag--rtl">RTL</span></div>
+          <p class="url">esimo.io/lp/Heblp/heb?cur=USD</p>
+          <a class="btn btn--dark" href="https://esimo.io/lp/Heblp/heb?cur=USD" target="_blank" rel="noopener">Open page</a>
+        </article>
+        <article class="card page-card">
+          <div class="top"><h3 class="h3"><span class="flag">🇸🇦</span>Arabic</h3><span class="tag tag--rtl">RTL</span></div>
+          <p class="url">esimo.io/lp/arablp/ara?cur=USD</p>
+          <a class="btn btn--dark" href="https://esimo.io/lp/arablp/ara?cur=USD" target="_blank" rel="noopener">Open page</a>
+        </article>
+        <article class="card page-card">
+          <div class="top"><h3 class="h3"><span class="flag">🇷🇺</span>Russian</h3><span class="tag">LTR</span></div>
+          <p class="url">esimo.io/lp/russianlp?cur=USD</p>
+          <a class="btn btn--dark" href="https://esimo.io/lp/russianlp?cur=USD" target="_blank" rel="noopener">Open page</a>
+        </article>
+        <article class="card page-card">
+          <div class="top"><h3 class="h3"><span class="flag">♾️</span>Unlimited</h3><span class="tag">LTR</span></div>
+          <p class="url">esimo.io/lp/unlimited</p>
+          <a class="btn btn--dark" href="https://esimo.io/lp/unlimited" target="_blank" rel="noopener">Open page</a>
+        </article>
+        <article class="card page-card">
+          <div class="top"><h3 class="h3"><span class="flag">🇪🇺</span>Europe only data</h3><span class="tag">LTR</span></div>
+          <p class="url">esimo.io/product/europe-only-data</p>
+          <a class="btn btn--dark" href="https://esimo.io/product/europe-only-data" target="_blank" rel="noopener">Open page</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--night" id="how">
+    <div class="wrap">
+      <h2 class="h2 titlerow"><img class="ico" src="assets/icons/compass.png" alt="">How a landing page gets made</h2>
+      <ol class="steps" style="list-style:none;padding:0">
+        <li class="step"><div class="head"><span class="num num--s">1</span>Design in Figma</div><p>Draft the page in Figma first. Get a yes from marketing before any build.</p></li>
+        <li class="step"><div class="head"><span class="num num--s">2</span>Translate</div><p>Get the copy in every language. Keep the promo code exactly as it is.</p></li>
+        <li class="step"><div class="head"><span class="num num--s">3</span>Build in Builder.io</div><p>Duplicate the closest existing page, swap the text and images.</p></li>
+        <li class="step"><div class="head"><span class="num num--s">4</span>Check</div><p>Desktop and phone. Hebrew and Arabic must also read right to left.</p></li>
+        <li class="step"><div class="head"><span class="num num--s">5</span>Publish</div><p>Use the same URL pattern as the other languages and send the final links.</p></li>
+      </ol>
+    </div>
+  </section>
+</main>
+
+<div data-footer></div>
+<script src="chrome.js"></script>
 </body>
 </html>
