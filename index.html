@@ -1,173 +1,194 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-<title>eSIMo Design — Welcome</title>
-<meta name="description" content="The language, tools, and taste we design with at eSIMo — brand kit, team, channels, tools, and the first two weeks." />
-<link rel="icon" href="favicon.ico" />
-<link rel="apple-touch-icon" href="assets/logo/apple-icon.png" />
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" />
-<link rel="stylesheet" href="styles.css" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>eSIMo Design — start here</title>
+  <meta name="description" content="Where everything lives for eSIMo designers: Drive, Figma, landing pages, Builder and the AI tools.">
+  <link rel="icon" href="favicon.png">
+  <link rel="apple-touch-icon" href="assets/brand/apple-touch-icon.png">
+  <link rel="preload" href="assets/fonts/manrope-800.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <div class="bg-orbs" aria-hidden="true"></div>
-  <div class="bg-grid" aria-hidden="true"></div>
+<div data-nav></div>
 
-  <div data-nav></div>
-
-  <main id="top">
-
-    <!-- HERO — landing with atmospheric backdrop + bottom reel -->
-    <section class="hero-landing" data-reveal style="--hero-bg: url('assets/imagery/generated/hero-landscape.png');">
-      <div class="hero-landing-bg" aria-hidden="true"></div>
-
-      <div class="hero-landing-inner">
-        <span class="eyebrow">Designer Onboarding · v1.0</span>
-        <h1 class="display">Welcome to<br /><span class="grad">eSIMo Design</span>.</h1>
-        <p class="lede">You're here to make travel feel easy. This is the language, tools, and taste we design with — before you touch a pixel.</p>
-        <div class="hero-ctas">
-          <a href="#story" class="btn btn-primary">Start the tour</a>
-          <a href="runway.html" class="btn btn-ghost">Jump to Week 1</a>
-        </div>
-        <div class="hero-meta">
-          <span class="dot"></span>
-          <span>Built on top of <a href="https://esimo.io" target="_blank" rel="noopener">esimo.io</a> — the app for travelers going online abroad.</span>
+<main>
+  <section class="hero">
+    <div class="wrap">
+      <div class="hero-text">
+        <h1 class="h1">Find anything.<br>Design faster.</h1>
+        <p class="lede">Drive folders, Figma files, landing pages, Builder and the AI tools we use, mapped in one place so your first week goes to design, not to hunting.</p>
+        <div class="btn-row">
+          <a class="btn btn--brand" href="map.html">Open the map</a>
+          <a class="btn btn--wash" href="#team">Meet the team</a>
         </div>
       </div>
+      <div class="hero-art" aria-hidden="true">
+        <img src="assets/brand/mascot.png" alt="" width="300" height="300">
+      </div>
+    </div>
+  </section>
 
-      <!-- Scrolling image reel at the bottom of the hero -->
-      <div class="hero-landing-reel" aria-hidden="true">
-        <div class="marquee">
-          <div class="marquee-track" id="heroReel"></div>
-        </div>
-      </div>
-    </section>
+  <ol class="how" aria-label="How this book works" style="list-style:none;margin-top:0">
+    <li class="how-item"><span class="num">1</span>Pick your task below<img class="inline-ico" src="assets/icons/point-down.png" alt=""></li>
+    <li class="how-item"><span class="num">2</span>Open the folder or the tool<img class="inline-ico" src="assets/icons/open-folder.png" alt=""></li>
+    <li class="how-item"><span class="num">3</span>Nothing there? Ask in Slack<img class="inline-ico" src="assets/icons/speech.png" alt=""></li>
+  </ol>
 
-    <!-- 01 STORY (editorial split — real esimo image + copy) -->
-    <section id="story" class="editorial-split" data-reveal>
-      <div class="split-art">
-        <img src="assets/imagery/hero-travelers.webp" alt="Travelers using eSIMo" />
-      </div>
-      <div class="split-text">
-        <div class="chapter-mark">
-          <span class="num">01</span>
-          <span class="label">The Story</span>
-        </div>
-        <h3>The story so&nbsp;far.</h3>
-        <p>eSIMo is a mobile app that keeps your internet, calls, numbers, and travel rewards on one screen. No plastic SIMs, no swapping cards at the airport, no five different apps fighting for space on the home screen.</p>
-        <p>We built it because travelers hate two things equally: a roaming bill that turns a good week into a bad month, and a plastic SIM you have to shop for, pop out, lose, and remember to swap back on the way home.</p>
-        <p>eSIMo started with data plans, but the app has kept growing — second numbers, international calling, cashback that pays for the next trip. The direction is <em>one connectivity layer for the whole journey</em>, not just a way to get online.</p>
-      </div>
-    </section>
-
-    <!-- 02 GOAL — north star pull-quote + 3 pillars -->
-    <section id="goal" class="band" data-reveal>
-      <div class="section-head">
-        <span class="chapter">02 — The Goal</span>
-        <h2 class="h2">What we're designing toward.</h2>
-      </div>
-      <blockquote class="north-star glass pad-xl">
-        <span class="quote-mark">"</span>
-        <p>A traveler lands, opens eSIMo, and is online before the seatbelt sign switches off — from a single screen they already trust.</p>
-        <span class="quote-attr">— The north star</span>
-      </blockquote>
-      <div class="cards-3">
-        <article class="card glass pad-lg">
-          <span class="card-index">01</span>
-          <h3 class="h3">Calm on landing</h3>
-          <p>The moments we design for are noisy — new city, jet lag, no signal. The screen has to be the quiet part.</p>
+  <section class="section section--tight-top">
+    <div class="wrap">
+      <h2 class="h2 h2--m">Start with what you need today</h2>
+      <div class="grid grid-4" style="margin-top:32px">
+        <article class="tile">
+          <div>
+            <h3 class="h3 titlerow" style="font-size:30px"><img class="ico" src="assets/icons/folder.png" alt="">Google Drive</h3>
+            <p>Assets, Marketing and Product folders: logos, fonts, campaign files, App Store material.</p>
+          </div>
+          <a class="btn btn--brand" href="map.html#drive">See Drive folders</a>
         </article>
-        <article class="card glass pad-lg">
-          <span class="card-index">02</span>
-          <h3 class="h3">Honest numbers</h3>
-          <p>Prices, GBs, expiry dates, coverage — always the same number in every place a traveler could look. No rounding up, no fine-print asterisks.</p>
+        <article class="tile">
+          <div>
+            <h3 class="h3 titlerow" style="font-size:30px"><img class="ico" src="assets/icons/puzzle.png" alt="">Figma</h3>
+            <p>Four team folders: General, Marketing, Product and Archive, and what goes in each.</p>
+          </div>
+          <a class="btn btn--brand" href="map.html#figma">See Figma folders</a>
         </article>
-        <article class="card glass pad-lg">
-          <span class="card-index">03</span>
-          <h3 class="h3">Moments of delight</h3>
-          <p>The mascot, the mini-animations, the sheen across the search bar — small warmth in a category most people expect to feel cold and technical.</p>
+        <article class="tile">
+          <div>
+            <h3 class="h3 titlerow" style="font-size:30px"><img class="ico" src="assets/icons/palette.png" alt="">Brand</h3>
+            <p>Logo, colors, type, mascots and what to avoid.</p>
+          </div>
+          <a class="btn btn--brand" href="brand.html">See brand</a>
+        </article>
+        <article class="tile">
+          <div>
+            <h3 class="h3 titlerow" style="font-size:30px"><img class="ico" src="assets/icons/toolbox.png" alt="">Tools</h3>
+            <p>Asta, Highfield, Builder.io, live landing pages and the rest of the stack.</p>
+          </div>
+          <a class="btn btn--brand" href="tools.html">See tools</a>
         </article>
       </div>
-    </section>
+    </div>
+  </section>
 
-    <!-- 03 AUDIENCE — editorial split reverse -->
-    <section id="audience" class="editorial-split reverse" data-reveal>
-      <div class="split-art">
-        <img src="assets/imagery/generated/hero-globe.png" alt="Global coverage" />
-      </div>
-      <div class="split-text">
-        <div class="chapter-mark">
-          <span class="num">03</span>
-          <span class="label">Who It's For</span>
+  <section class="section section--night" id="weeks">
+    <div class="wrap">
+      <h2 class="h2">Your first two weeks</h2>
+      <div class="cols" style="margin-top:40px">
+        <div class="col">
+          <h3 class="h3 titlerow"><img class="ico" src="assets/icons/seedling.png" alt="">Days 1–5: settle in</h3>
+          <ul class="checks">
+            <li><label class="check"><input type="checkbox" id="c1"><span class="box"></span><span>Install Manrope from Google Fonts</span></label></li>
+            <li><label class="check"><input type="checkbox" id="c2"><span class="box"></span><span>Click through every live page of esimo.io</span></label></li>
+            <li><label class="check"><input type="checkbox" id="c3"><span class="box"></span><span>Post a hello in Slack with your Figma handle</span></label></li>
+            <li><label class="check"><input type="checkbox" id="c4"><span class="box"></span><span>Read the project notes (PROJECT_MEMORY.md)</span></label></li>
+          </ul>
         </div>
-        <h3>Different trips, same&nbsp;request.</h3>
-        <p>The person hopping between three countries in a fortnight. The remote worker who lives out of a carry-on. The parent bringing kids abroad and terrified of a $600 roaming bill. The retiree on their first cruise.</p>
-        <p><em>Get me online without a saga.</em></p>
+        <div class="col">
+          <h3 class="h3 titlerow"><img class="ico" src="assets/icons/magnifier.png" alt="">Week 1: absorb</h3>
+          <ul class="checks">
+            <li><label class="check"><input type="checkbox" id="c5"><span class="box"></span><span>Open the App Revamp Figma and compare it with the live app</span></label></li>
+            <li><label class="check"><input type="checkbox" id="c6"><span class="box"></span><span>Sit in on one customer or team call</span></label></li>
+            <li><label class="check"><input type="checkbox" id="c7"><span class="box"></span><span>Have a 20-minute 1:1 with each teammate</span></label></li>
+            <li><label class="check"><input type="checkbox" id="c8"><span class="box"></span><span>Check every landing page on desktop and phone</span></label></li>
+          </ul>
+        </div>
+        <div class="col">
+          <h3 class="h3 titlerow"><img class="ico" src="assets/icons/rocket.png" alt="">Week 2: contribute</h3>
+          <ul class="checks">
+            <li><label class="check"><input type="checkbox" id="c9"><span class="box"></span><span>Pick one bounded design ticket</span></label></li>
+            <li><label class="check"><input type="checkbox" id="c10"><span class="box"></span><span>Draft it in Figma and get one round of feedback</span></label></li>
+            <li><label class="check"><input type="checkbox" id="c11"><span class="box"></span><span>Review the result live and fix what drifted</span></label></li>
+            <li><label class="check"><input type="checkbox" id="c12"><span class="box"></span><span>Write down what you learned</span></label></li>
+          </ul>
+        </div>
       </div>
-    </section>
+      <div class="rituals">
+        <p>Weekly: post what you shipped and what is next in Slack.</p>
+        <p>Monthly: audit one page for spacing, type and contrast.</p>
+        <p>Stuck for 30 minutes? Ask in Slack with a screenshot.</p>
+      </div>
+    </div>
+  </section>
 
-    <!-- 04 PHILOSOPHY — 5 principles -->
-    <section id="philosophy" class="band" data-reveal>
-      <div class="section-head">
-        <span class="chapter">04 — Design Philosophy</span>
-        <h2 class="h2">How eSIMo looks and feels.</h2>
-        <p class="section-sub">Five principles that describe the actual visual language — dark surfaces, one electric blue, generous whitespace, glassmorphism, and a mascot that earns its place.</p>
+  <section class="section" style="padding-bottom:0">
+    <div class="wrap">
+      <h2 class="h2">How we talk</h2>
+      <p class="lede" style="margin-top:12px">Three places, three jobs. Pick the one that matches how fast you need an answer.</p>
+      <div class="grid grid-3" style="margin-top:40px">
+        <article class="card channel">
+          <div class="channel-top"><span class="plate"><img src="assets/tools/slack-blue.svg" alt=""></span><h3 class="h3">Slack</h3></div>
+          <p>Daily async chatter with product, engineering and ops.</p>
+          <div class="rule">Reply in the thread. Never start a new top-level message for a follow-up.</div>
+        </article>
+        <article class="card channel">
+          <div class="channel-top"><span class="plate"><img src="assets/tools/telegram-blue.svg" alt=""></span><h3 class="h3">Telegram</h3></div>
+          <p>Fast informal pings with the founders and the travel-side crew.</p>
+          <div class="rule">Voice notes are fine. Leave the decision in Slack so it stays searchable.</div>
+        </article>
+        <article class="card channel">
+          <div class="channel-top"><span class="plate"><img src="assets/tools/figma-blue.svg" alt=""></span><h3 class="h3">Figma</h3></div>
+          <p>Live design surface for the app, the marketing site and brand assets.</p>
+          <div class="rule">Branch off the shared library. Never edit components on main.</div>
+        </article>
       </div>
-      <div class="cards-5">
-        <article class="card glass pad-lg"><span class="card-index">01</span><h3 class="h3">Dark by default</h3><p>Deep navy and near-black behind everything, because a traveler is checking the phone on a red-eye and in bright sun in the same afternoon.</p></article>
-        <article class="card glass pad-lg"><span class="card-index">02</span><h3 class="h3">One electric blue</h3><p><span class="ink-brand">#1CA4FF</span> does the pointing — one accent for the action, the link, the highlight. No rainbow of statuses. If it glows, it matters.</p></article>
-        <article class="card glass pad-lg"><span class="card-index">03</span><h3 class="h3">Space that breathes</h3><p>Long scrolls, wide gutters, headlines that get room to land. A traveler reading in the back of a taxi should never feel crowded on a small screen.</p></article>
-        <article class="card glass pad-lg"><span class="card-index">04</span><h3 class="h3">Glass over depth</h3><p>Frosted panels, soft blur, the world visible through the UI. We're the layer between the traveler and the place — never a wall in front of it.</p></article>
-        <article class="card glass pad-lg"><span class="card-index">05</span><h3 class="h3">Mascot earns its place</h3><p>The little eSIM face is not decoration. It shows up where a traveler needs a nudge, a wink, or a moment of calm — and stays out otherwise.</p></article>
-      </div>
-    </section>
+    </div>
+  </section>
 
-    <!-- What next -->
-    <section class="band band-narrow band-tight" data-reveal>
-      <div class="section-head left">
-        <span class="eyebrow">What next</span>
-        <h2 class="h2">Six more chapters.</h2>
-      </div>
-      <div class="cards-3">
-        <a href="brand.html" class="card glass pad-lg" style="text-decoration:none;color:inherit;"><span class="card-index">05</span><h3 class="h3">Brand Identity →</h3><p>Logo, colors, typography — everything you'll want to reuse.</p></a>
-        <a href="team.html"  class="card glass pad-lg" style="text-decoration:none;color:inherit;"><span class="card-index">06</span><h3 class="h3">The Team →</h3><p>Who you'll ping, and who runs what across the org.</p></a>
-        <a href="channels.html" class="card glass pad-lg" style="text-decoration:none;color:inherit;"><span class="card-index">07</span><h3 class="h3">Channels →</h3><p>Slack, Telegram, Meet — the etiquette that gets you invited to more calls.</p></a>
-      </div>
-    </section>
-  </main>
+  <section class="section" id="team">
+    <div class="wrap">
+      <h2 class="h2">Who to ask</h2>
+      <p class="lede" style="margin-top:12px">A small team with low ceremony. Ping people directly; leave decisions in Slack so they stay searchable.</p>
 
-  <div data-footer></div>
-  <script src="chrome.js"></script>
-  <script>
-    // Curated hero reel — pick the best of every mood, alternate app / business
-    // so the bar reads as one system. Duplicated for the seamless loop.
-    const HERO_REEL = [
-      "assets/figma/mascot/mascot-05.png",
-      "assets/imagery/generated/hero-globe.png",
-      "assets/figma/mascot/mascot-13.png",
-      "assets/imagery/hero-travelers.webp",
-      "assets/imagery/generated/hero-orb.png",
-      "assets/figma/mascot/mascot-07.png",
-      "assets/imagery/generated/hero-cabin.png",
-      "assets/figma/mascot/mascot-09.png",
-      "assets/imagery/generated/hero-landscape.png",
-      "assets/figma/mascot/mascot-15.png",
-      "assets/imagery/local-esim.webp",
-      "assets/imagery/generated/hero-dashboard.png",
-      "assets/figma/mascot/mascot-16.png",
-      "assets/imagery/generated/hero-street.png",
-      "assets/figma/app-revamp.png",
-    ];
-    const reel = document.getElementById("heroReel");
-    if (reel) {
-      const html = HERO_REEL.map(src =>
-        `<div class="marquee-item"><img src="${src}" alt="" /></div>`
-      ).join("");
-      reel.innerHTML = html + html;
-    }
-  </script>
+      <div style="margin-top:40px">
+        <div class="team-group">
+          <h3 class="h3 titlerow"><img class="ico" src="assets/icons/compass.png" alt="">Founders and leadership</h3>
+          <div class="grid grid-4 team">
+            <article class="person"><img class="photo" src="assets/team/liroy-tisona.jpg" alt="" width="72" height="72"><div><strong>Liroy Tisona</strong><span>Founder &amp; CEO</span></div></article>
+            <article class="person"><img class="photo" src="assets/team/eli-bar-lev.jpg" alt="" width="72" height="72"><div><strong>Eli Bar-Lev</strong><span>Co-founder &amp; COO. Product, marketing and growth day to day.</span></div></article>
+            <article class="person"><img class="photo" src="assets/team/tomer-miller.jpg" alt="" width="72" height="72"><div><strong>Tomer Miller</strong><span>Chief Growth Officer. Acquisition, retention, pricing.</span></div></article>
+          </div>
+        </div>
+
+        <div class="team-group">
+          <h3 class="h3 titlerow"><img class="ico" src="assets/icons/chart.png" alt="">Growth and marketing</h3>
+          <div class="grid grid-4 team">
+            <article class="person"><div class="avatar" aria-hidden="true">SZ</div><div><strong>Shiran Z</strong><span>Product Marketing &amp; Growth Manager</span></div></article>
+            <article class="person"><img class="photo" src="assets/team/ron-ami-erlich.jpg" alt="" width="72" height="72"><div><strong>Ron-Ami Erlich</strong><span>VP Marketing</span></div></article>
+          </div>
+        </div>
+
+        <div class="team-group">
+          <h3 class="h3 titlerow"><img class="ico" src="assets/icons/pencil.png" alt="">Design and creative</h3>
+          <div class="grid grid-4 team">
+            <article class="person"><img class="photo" src="assets/team/enmanuel-yasell.jpg" alt="" width="72" height="72"><div><strong>Enmanuel Yasell</strong><span>Product design and creative strategy (Design Team Lead).</span></div></article>
+            <article class="person"><img class="photo" src="assets/team/elizabeth-strum.jpg" alt="" width="72" height="72"><div><strong>Elizabeth Strum</strong><span>Web &amp; Creative Designer</span></div></article>
+            <article class="person"><img class="photo" src="assets/team/olzhas-kabi.jpg" alt="" width="72" height="72"><div><strong>Olzhas Kabi</strong><span>Web &amp; Creative Designer</span></div></article>
+          </div>
+        </div>
+
+        <div class="team-group">
+          <h3 class="h3 titlerow"><img class="ico" src="assets/icons/handshake.png" alt="">Partnerships</h3>
+          <div class="grid grid-4 team">
+            <article class="person"><img class="photo" src="assets/team/neil-zeff.jpg" alt="" width="72" height="72"><div><strong>Neil Zeff</strong><span>Head of International Partnerships</span></div></article>
+            <article class="person"><div class="avatar" aria-hidden="true">BM</div><div><strong>Breiner Madrid</strong><span>Senior Manager, Global Partnerships</span></div></article>
+          </div>
+        </div>
+
+        <div class="team-group">
+          <h3 class="h3 titlerow"><img class="ico" src="assets/icons/speech.png" alt="">Customer</h3>
+          <div class="grid grid-4 team">
+            <article class="person"><img class="photo" src="assets/team/sivan-barak.jpg" alt="" width="72" height="72"><div><strong>Sivan Barak</strong><span>Customer Support Manager</span></div></article>
+            <article class="person"><img class="photo" src="assets/team/yair-yosef-shalom.jpg" alt="" width="72" height="72"><div><strong>Yair Yosef Shalom</strong><span>Customer Success. Ask about data quality.</span></div></article>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<div data-footer></div>
+<script src="chrome.js"></script>
 </body>
 </html>
